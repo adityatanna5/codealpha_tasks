@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Social Media App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+
+    <div id="loginPage" class="auth-container">
+
+        <div class="auth-box">
+
+            <h1>SocialApp</h1>
+
+            <h2>Login</h2>
+
+            <input type="text" id="loginUsername" placeholder="Username">
+
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button onclick="login()">
+                Login
+            </button>
+
+            <p>
+                Don't have account?
+                <span onclick="showSignup()">
+                    Signup
+                </span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SIGNUP PAGE -->
+
+    <div id="signupPage" class="auth-container hidden">
+
+        <div class="auth-box">
+
+            <h1>SocialApp</h1>
+
+            <h2>Signup</h2>
+
+            <input type="text" id="signupUsername" placeholder="Username">
+
+            <input type="password" id="signupPassword" placeholder="Password">
+
+            <button onclick="signup()">
+                Signup
+            </button>
+
+            <p>
+                Already have account?
+                <span onclick="showLogin()">
+                    Login
+                </span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- APP -->
+
+    <div id="appPage" class="hidden">
+
+        <!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="logo">
+        SocialApp
+    </div>
+
+    <div>
+
+        <button onclick="toggleTheme()" class="theme-btn">
+            🌙
+        </button>
+
+        <button onclick="logout()" class="logout-btn">
+            Logout
+        </button>
+
+    </div>
+
+</div>
+
+        <!-- MAIN -->
+
+        <div class="container">
+
+            <!-- LEFT -->
+
+            <div class="left-sidebar">
+
+                <div class="profile-card">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+                    <h2 id="profileName"></h2>
+
+                    <p>Welcome to SocialApp </p>
+
+                </div>
+
+            </div>
+
+            <!-- FEED -->
+
+            <div class="feed">
+
+                <div class="create-post">
+
+                    <textarea
+                        id="content"
+                        placeholder="What's on your mind?"
+                    ></textarea>
+                    <input type="file" id="image">
+
+                    <button onclick="createPost()">
+                        Post
+                    </button>
+
+                </div>
+
+                <div id="posts"></div>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="right-sidebar">
+
+                <h3>Friends Online</h3>
+
+                <p>🟢 Rahul</p>
+                <p>🟢 Priya</p>
+                <p>🟢 Aman</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
